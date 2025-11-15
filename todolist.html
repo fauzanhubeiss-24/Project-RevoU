@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Project Revou</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Todo List Tugas Sekolah🏫</h2>
+
+        <div class="input-row">
+            <input type="text" id="taskInput" placeholder="Masukan List...">
+            <input type="date" id="dateInput">
+            <button id="addBtn">add</button>
+        </div>
+        
+        <button id="deleteAll">Delete All</button>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Task</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="taskList">
+                <tr><td colspan="4" class="empty">No task found</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script src="tugas.js"></script>
+</body>
+</html>
